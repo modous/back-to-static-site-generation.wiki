@@ -25,6 +25,10 @@ We hebben ook weer code conventies afgesproken om onze code zoveel mogelijk op e
 
 Hier is de link naar de code conventies: https://github.com/modous/back-to-static-site-generation/wiki/Code-Conventies
 
+## Collaborating conventions
+
+Wij zijn weer bij elkaar gaan komen zitten om de collaboration conventions bestand aan te maken. Hierin hebben we paar dingen besproken hoe we verder te werk zouden gaan werken de aankomende week.
+
 
 # Ontwerpen
 >Mohamed
