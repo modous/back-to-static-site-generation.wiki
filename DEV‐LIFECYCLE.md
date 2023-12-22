@@ -31,6 +31,14 @@ Wij zijn weer bij elkaar gaan komen zitten om de collaboration conventions besta
 
 Hierbij weer de link voor de collaborating conventions: https://github.com/modous/back-to-static-site-generation/wiki/Collaborating-conventions
 
+## Github Projectboard
+
+We hebben het projectboard van strandeiland gekoppeld aan de huidige repository zodat we de oude issues mee konden nemen naar de nieuwe project. Ook heb ik nieuwe issues aangemaakt en mijn naam eraan gekoppeld. Voor de issues waar ik gelijk mee te werk zou gaan heb ik verplaatst naar in progress. Ik heb de atomic design van mijn navigatie bar toegevoegd en gewerkt aan de 17 sustainable life goals die op elke wens zou moeten komen te staan.
+
+<img width="1093" alt="image" src="https://github.com/modous/back-to-static-site-generation/assets/34092733/f335967f-c3ba-4acf-b040-25d7bd014dfb">
+
+Hierbij de link naar het projectboard:https://github.com/users/MokhtarAkle/projects/4/views/1
+
 # Ontwerpen
 >Mohamed
 
