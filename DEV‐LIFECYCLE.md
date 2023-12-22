@@ -7,7 +7,14 @@ Na het opzetten van het project hebben wij gelijk gekeken wat de DoD waren voor 
 <img width="1063" alt="image" src="https://github.com/MokhtarAkle/back-to-static-site-generation/assets/34092733/2ca69625-3dca-423e-9680-a88730f59393">
 
 
-Wij zijn daarna begonnen met het maken van de team canvas. Ook hebben hebben wij de code conventies in een apart bestand aangemaakt. Zodat wij allemaal de zelfde structuur hanteren. En hebben wij verder een collaboration conventies bestand aangemaakt voor algemene afspraken zoals de standups die wij elke maandag woensdag en vrijdag doen.
+Wij zijn daarna begonnen met het maken van de team canvas:
+
+<img width="740" alt="image" src="https://github.com/modous/back-to-static-site-generation/assets/34092733/91bdc3b8-f3fa-4366-a02f-1599868f31ba">
+
+
+We hebben voor deze sprint dezelfde opdrachtgever en hebben daarom alleeb besloten het hoofddoel aan te passen. Voor de rest waren er geen grote veranderingen.
+
+ Ook hebben hebben wij de code conventies in een apart bestand aangemaakt. Zodat wij allemaal de zelfde structuur hanteren. En hebben wij verder een collaboration conventies bestand aangemaakt voor algemene afspraken zoals de standups die wij elke maandag woensdag en vrijdag doen.
 
 Hierbij een link naar onze team canvas: https://miro.com/app/board/uXjVNMqkvNg=/
 
