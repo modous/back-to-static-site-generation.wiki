@@ -111,6 +111,78 @@ En met deze regel haal ik de image op:
 ```
 
 
+Ook heb ik de navbar en sdg opgedeeld in atomic design components. Hier een voorbeeld hoe ik het met de Sdg's doe.
+
+**Atom:**
+
+Door export let data te doen kan ik de data die hij uit hygraph ophaalt meegeven aan andere bestanden.
+
+```html
+<script>
+	export let data;
+
+	// console.log(data);
+</script>
+
+<img class="susDevGoal" src={data.wish.image.image.url} alt="Sustainable development goals" />
+
+<style>
+	.susDevGoal {
+		max-width: 100px;
+		max-height: 100px;
+		margin: 1em;
+	}
+</style>
+```
+
+**molecule:**
+
+ik import de sdg image uit de atom.
+
+```html
+<script>
+	import SdgImage from '../atoms/sdgImage.svelte';
+	export let data;
+	// console.log(data.wish.image.url);
+</script>
+
+<section class="container-susDevGoal">
+	<img
+		class="susDevGoal"
+		src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Sustainable_Development_Goal_01NoPoverty.svg/599px-Sustainable_Development_Goal_01NoPoverty.svg.png"
+		alt="sustainable development goal 1"
+	/>
+	<SdgImage {data} />
+</section>
+
+<style>
+	.susDevGoal {
+		max-width: 100px;
+		max-height: 100px;
+		margin: 1em;
+	}
+	.container-susDevGoal {
+		display: flex;
+		flex-direction: row;
+		margin-left: 2em;
+	}
+</style>
+
+```
+
+**De pagina van wens(page.svelte:**
+
+Ik importeer de sdg uit molecules.
+
+```js
+import Sdg from '$lib/molecules/sdg.svelte';
+```
+
+ik geef zo data mee van hygraph zodat hij de image in de atom ook kan ophalen.
+
+```html
+<Sdg {data} />
+```
 
 
 # Integreren
