@@ -21,9 +21,9 @@ Hierbij een link naar onze team canvas: https://miro.com/app/board/uXjVNMqkvNg=/
 
 ## Code Conventies:
 
-We hebben ook weer code conventies afgesproken om onze code zoveel mogelijk op elkaar te laten lijken om een beweging op te gaan. Zo spraken we af hoe we html, css en javascript schrijven. Bijvoorbeeld het gebruik van camelCasing van id's in css en variabelen in javascript.
+We hebben ook weer code conventies afgesproken om onze code zoveel mogelijk op elkaar te laten lijken. Zo spraken we af hoe we html, css en javascript gaan schrijven. Bijvoorbeeld het gebruik van camelCasing van id's in css en variabelen in javascript.
 
-Deze afspraken hadden we via Discord gemaakt en staan op gesteld in een Markdown bestand in de codebase.
+Hier is de link naar de code conventies: https://github.com/modous/back-to-static-site-generation/wiki/Code-Conventies
 
 
 # Ontwerpen
