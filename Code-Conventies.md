@@ -73,3 +73,7 @@ De volgorde in javascript die we hanteren is:
 ### ESLint
 
 Om met javascript fouten snel te vinden, gebruiken we ESLint. Deze extentie geeft errors aan en highlight de code waar het misdreigd te gaan. Ook wijst die door naar ESLint's eigen documentatie voor verdere informatie.
+
+### Gitmoji
+
+Wij hebben besproken om vanaf volgende sprint te werken met Gitmoji. Dit houd in dat we bij elke commit een emoji die beheerd wordt door github gebruiken om zo een betere structuur krijgen van wat er gebeurd is in deze commit
