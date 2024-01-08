@@ -3,9 +3,17 @@
 Wij hebben op donderdag 21 december een sprint review gedaan met de opdrachtgever. Hier hebben wij ons werk van de afgelopen 3 weken laten zien. Ik heb zelf mijn sdg designs laten zien op de overzicht en specifieke wens pagina. Ook heb ik mijn aangepaste navigatie balk laten zien.
 
 De opdrachtgever wilde dat de sdg's per wens te zien waren maar ook op de overzichtspagina zodat er gesorteerd erop kon worden.
-Ik heb dit vervolgens gepresenteerd en de opdrachtgever was er erg tevreden over. Wel had hij wat extra tips en feedback die ik mee kon nemen naar volgende sprint. 
+Ik heb dit vervolgens gepresenteerd en de opdrachtgever was er erg tevreden over. Wel had hij wat extra tips en feedback die ik mee kon nemen naar volgende sprint. Zo vond hij dat de SDG's wat kleiner moesten en dat ik een voorbeeld kon nemen van deze website: https://happylocals.nl/organization/9024/almansweide
 
-De opdrachtgever wilde namelijk dat je per status een reactie kon achterlaten, hiervoor heb ik 3 verschillende ontwerpen voor gemaakt in figma. Vervolgens heb ik dit gepresenteerd, de opdrachtgever was er erg tevreden mee. Ik heb hem meegenomen in de 3 verschillende versies en heb hem verteld welke versie naar onze mening het best zou passen (de middelste). Hieronder zijn de ontwerpen te zien:
+Wel moesten de SDG's wel iets groter zodat het duidelijk is welke SDG het is. Ook wou hij dat je op de SDG's kan klikken zodat je naar een informatiepagina gaat over die SDG zodat je weet wat het betekend.
+
+![image](https://github.com/modous/back-to-static-site-generation/assets/34092733/4df49cae-c30f-42bb-8322-5693c04e76d8)
+
+Hieronder kan je de filter en sorteer functie schets zien die we aan de opdrachtgever hebben gepresenteerd. Hij vond dit een goed idee en wou dat wij hier aan verder konden werken de aankomende sprint:
+
+![image](https://github.com/modous/back-to-static-site-generation/assets/34092733/6a5480bd-481f-4cb5-a862-dfc87ca28ccb)
+
+
 
 
 # Feedback
