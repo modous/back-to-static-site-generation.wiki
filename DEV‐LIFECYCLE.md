@@ -196,13 +196,8 @@ Wij hadden de website eerst live gezet op Vercel maar nadat er een error versche
 Wij hebben de website live kunnen zetten op Netlify:
 [Bekijk de site 📶](https://hallostrandeiland-s16.netlify.app/)
 
+
 # Testen
-
-Ik heb eerst een test gedaan op performance en accessibility door middel van een Lighthouse test.
-
-## Performance
-
-In ligthouse heb ik een performance test gedaan, die kwam positief terug wat ik ook had verwacht.
 
 ## Accesibility
 
