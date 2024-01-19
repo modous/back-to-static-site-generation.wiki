@@ -14,6 +14,7 @@ Hieronder kan je de filter en sorteer functie schets zien die we aan de opdracht
 ![image](https://github.com/modous/back-to-static-site-generation/assets/34092733/6a5480bd-481f-4cb5-a862-dfc87ca28ccb)
 
 
+<img width="500" alt="image" src="https://github.com/modous/back-to-static-site-generation/assets/34092733/cf285cc8-2829-4b6c-967d-519477ac6fb1">
 
 
 # Feedback
