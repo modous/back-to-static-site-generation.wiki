@@ -199,12 +199,9 @@ Wij hebben de website live kunnen zetten op Netlify:
 
 # Testen
 
-## Accesibility
+## Browser test
 
-Ik heb een ligthouse test gedaan, op Accessibility heb ik een score van 100%. Om verder te kijken of alles werkt op basis van toegankelijkheid doe ik nog een user test.
-
-
-Ik heb daarna zelf ook de Navigatie Component getest door middel van een User test en een Browser test. Ik heb de Browsers Safari en Chrome gebruikt om te testen beide werkten prima zonder problemen.
+Ik heb de Navigatie Component getest door middel van een Browser test. Ik heb de Browsers Safari en Chrome gebruikt om te testen beide werkten prima zonder problemen.
 
 ![image](https://github.com/modous/dont-repeat-yourself-component-library/assets/34092733/2523e4a0-e611-4701-bc2c-c1daa588a8e0)
 
